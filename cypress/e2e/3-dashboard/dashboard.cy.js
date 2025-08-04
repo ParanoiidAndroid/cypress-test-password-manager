@@ -6,7 +6,7 @@ describe("Dashboard - Panel de Contraseñas", () => {
   it("Crea una contraseña correctamente", () => {
     const serviceName = `Cypress Test ${Date.now()}`;
     const username = "testuser";
-    const password = "passwordSegura123";
+    const password = "aaaaaa";
     const notes = "Creada con Cypress";
 
     cy.get("form").as("vaultForm");
