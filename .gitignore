@@ -1,0 +1,17 @@
+# Node
+/node_modules
+/package-lock.json
+/npm-debug.log*
+
+# Cypress
+/cypress/videos
+/cypress/screenshots
+/cypress/results
+
+# Variables de entorno
+.env
+.env.local
+
+# Build
+/dist
+/build
